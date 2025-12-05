@@ -1,0 +1,14 @@
+type Query {
+    saldo(conta: Int!): Float! @field(resolver: "App\\GraphQL\\Queries\\SaldoQuery@__invoke")
+}
+
+type Mutation {
+    sacar(conta: Int!, valor: Float!): ContaResponse! @field(resolver: "App\\GraphQL\\Mutations\\SacarMutation@__invoke")
+    depositar(conta: Int!, valor: Float!): ContaResponse! @field(resolver: "App\\GraphQL\\Mutations\\DepositarMutation@__invoke")
+}
+
+type ContaResponse {
+    conta: Int!
+    saldo: Float!
+}
+

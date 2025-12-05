@@ -1,0 +1,18 @@
+[2025-12-04 22:31:20] local.ERROR: Method Illuminate\Foundation\Console\ClosureCommand::hourly does not exist. {"exception":"[object] (BadMethodCallException(code: 0): Method Illuminate\\Foundation\\Console\\ClosureCommand::hourly does not exist. at /home/hyuri/funcional-bank-api/vendor/laravel/framework/src/Illuminate/Macroable/Traits/Macroable.php:112)
+[stacktrace]
+#0 /home/hyuri/funcional-bank-api/routes/console.php(8): Illuminate\\Console\\Command->__call()
+#1 /home/hyuri/funcional-bank-api/app/Console/Kernel.php(25): require('...')
+#2 /home/hyuri/funcional-bank-api/vendor/laravel/framework/src/Illuminate/Foundation/Console/Kernel.php(453): App\\Console\\Kernel->commands()
+#3 /home/hyuri/funcional-bank-api/vendor/laravel/framework/src/Illuminate/Foundation/Console/Kernel.php(199): Illuminate\\Foundation\\Console\\Kernel->bootstrap()
+#4 /home/hyuri/funcional-bank-api/artisan(24): Illuminate\\Foundation\\Console\\Kernel->handle()
+#5 {main}
+"} 
+[2025-12-04 22:31:46] local.ERROR: Method Illuminate\Foundation\Console\ClosureCommand::hourly does not exist. {"exception":"[object] (BadMethodCallException(code: 0): Method Illuminate\\Foundation\\Console\\ClosureCommand::hourly does not exist. at /home/hyuri/funcional-bank-api/vendor/laravel/framework/src/Illuminate/Macroable/Traits/Macroable.php:112)
+[stacktrace]
+#0 /home/hyuri/funcional-bank-api/routes/console.php(8): Illuminate\\Console\\Command->__call()
+#1 /home/hyuri/funcional-bank-api/app/Console/Kernel.php(25): require('...')
+#2 /home/hyuri/funcional-bank-api/vendor/laravel/framework/src/Illuminate/Foundation/Console/Kernel.php(453): App\\Console\\Kernel->commands()
+#3 /home/hyuri/funcional-bank-api/vendor/laravel/framework/src/Illuminate/Foundation/Console/Kernel.php(199): Illuminate\\Foundation\\Console\\Kernel->bootstrap()
+#4 /home/hyuri/funcional-bank-api/artisan(24): Illuminate\\Foundation\\Console\\Kernel->handle()
+#5 {main}
+"} 
